@@ -2,7 +2,7 @@
 
 Can news about a country tell us anything about its stock market risk before the market moves? And is it useful for an emerging-markets portfolio?
 
-This project was done for the Emerging Markets team of the Portfolio Management Program (PMP) in Vienna, December 2026, by Charles Morton and Melaniia Skupova. This repository contains the news data pipeline I built: GDELT queries in BigQuery, cleaning and merging in Python, and the abnormal-attention measure.
+This project was done for the Emerging Markets team of the Portfolio Management Program (PMP) in Vienna, December 2026. This repository contains the news data pipeline I built: GDELT queries in BigQuery, cleaning and merging in Python, and the abnormal-attention measure.
 
 ![Abnormal international attention to politics](results/abnormal_attention_intl_politics.png)
 
